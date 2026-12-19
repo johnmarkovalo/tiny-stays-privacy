@@ -59,7 +59,7 @@
     <p><strong>Contact:</strong> <a href="mailto:support@symflo.dev">support@symflo.dev</a></p>
   </div>
 
-  <p><strong>In short: Tiny Stays collects very little.</strong> It has no ads, no analytics and no crash reporting, and you never need an account to play. If you choose to make one, with your Google or Apple account, we keep a copy of your hotels, so you can get them back on another phone. With an account you can also open your street to friends. RevenueCat keeps a record of what was bought.</p>
+  <p><strong>In short: Tiny Stays collects very little.</strong> It has no ads and no crash reporting, and you never need an account to play. It counts how the game is used, without saying who is playing, and you can switch that off. If you choose to make one, with your Google or Apple account, we keep a copy of your hotels, so you can get them back on another phone. With an account you can also open your street to friends. RevenueCat keeps a record of what was bought.</p>
 
   <h2>What the game keeps on your device</h2>
   <ul>
@@ -69,7 +69,8 @@
     <li>your friends list, the players you blocked, and pictures of your friends' streets;</li>
 <li>your settings, and a short technical log of purchase steps;</li>
     <li>if you make an account: whether it is with Google or Apple, your email if it is with Google, and a pass that keeps you signed in;</li>
-    <li>a short technical log of sign-ins that went wrong, without your email.</li>
+    <li>a short technical log of sign-ins that went wrong, without your email;</li>
+    <li>the count of what you used today, until it is sent (see <a href="#use">How the game is used</a>).</li>
   </ul>
   <p>This stays in the app's own storage, and we don't receive it unless you make an account (below). On an iPhone or iPad, your own iCloud or computer backup may include it. Uninstalling the game deletes it from the device. Without an account, we can't bring a deleted hotel back.</p>
 
@@ -90,6 +91,17 @@
 
   <h2>News of an update</h2>
   <p>Since version 1.3.0 the game asks our server at Google (Firebase), when it starts and every few hours after that, which version is the newest, so it can tell you about an update. It sends nothing about you. As with any website, Google's servers see your internet address.</p>
+
+  <h2 id="use">How the game is used</h2>
+  <p>Since version 1.3.0 the game counts what gets used, so we can see what players enjoy and where they get stuck. This is on when you start, and you can switch it off at any time in Settings, under <strong>Help make the game better</strong>. For each day you play, the game sends one small record to our server at Google (Firebase):</p>
+  <ul>
+    <li>the day, the day the game was first used on this device, on how many days you have played, and for how many minutes today;</li>
+    <li>the game's version, and whether it came from the App Store or Google Play;</li>
+    <li>your Level and Stars, how many hotels and rooms you have, your Coins and Gems, and how many purchases you have made;</li>
+    <li>how often some things were done, such as opening the Shop, collecting a goal, choosing a piece with too few Gems, or closing the store's payment window.</li>
+  </ul>
+  <p>Every day gets a new random number. The record has no name, hotel name, email, account, purchase ID or device ID in it. So we don't know which records are yours, and can't look them up or delete them one by one. We use them only to make the game and its prices better, never for advertising, and we delete them after two years. As with any website, Google's servers see your internet address.</p>
+  <p>When you switch it off, nothing more is counted or sent, and what was still waiting on your device is thrown away.</p>
 
   <h2>Purchases and RevenueCat</h2>
   <p>The game sells packs of Gems. Buying them is optional. The App Store or Google Play handles the payment, and we never see your card, account or payment details.</p>
